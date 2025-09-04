@@ -18,7 +18,7 @@ const LinkResult = ({ inputValue }) => {
       );
 
       console.log("✅ TinyURL response:", res.data);
-      setShortenLink(res.data); // TinyURL gives the short URL directly
+      setShortenLink(res.data); 
       setError(false);
     } catch (err) {
       console.error("❌ API error:", err);
